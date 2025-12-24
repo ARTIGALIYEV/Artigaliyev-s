@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigaliyev Bekhruz | Web Designer & Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <div class="logo">AB.</div>
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+                <li><a href="#comments" data-i18n="nav.comments">Comments</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <div class="nav-extras">
+                <div id="clock" class="nav-clock">00:00:00</div>
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="uz">UZ</button>
+                </div>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    <header class="hero" id="home">
+        <div class="container">
+            <p class="subtitle" data-i18n="hero.subtitle">Hello, I'm</p>
+            <h1>Artigaliyev Bekhruz</h1>
+            <h2 class="role" data-i18n="hero.role">Web Designer & CS Student</h2>
+            <p class="tagline" data-i18n="hero.tagline">Building clean, minimalist, and human-centered digital experiences.</p>
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero.projects">View Projects</a>
+                <a href="#blog" class="btn btn-secondary" data-i18n="hero.blog">Read Blog</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-i18n="about.text1">I'm a student of Mathematics and Computer Science with a passion for web design and frontend development. I don't just write code; I build personal brands and meaningful digital spaces.</p>
+                    <p data-i18n="about.text2">My journey is driven by curiosity—whether it's exploring psychology, diving into self-growth, or keeping a personal daily diary. I believe in continuous learning and creating structured, beautiful things.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills.title">Skills & Tools</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3 data-i18n="skills.frontend">Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript (ES6+)</p>
+                </div>
+                <div class="skill-card">
+                    <h3 data-i18n="skills.design">Design</h3>
+                    <p>UI/UX Fundamentals, Figma</p>
+                </div>
+                <div class="skill-card">
+                    <h3 data-i18n="skills.tools">Tools & Other</h3>
+                    <p data-i18n="skills.toolsList">Git, Responsive Design, Teaching</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects.title">Projects</h2>
+            <div id="projects-container" class="projects-grid">
+                <!-- Projects will be rendered here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="blog.title">Latest Thoughts</h2>
+            <div id="blog-container" class="blog-grid">
+                <!-- Blog posts will be rendered here by JS -->
+            </div>
+        </div>
+    </section>
+    <section id="comments" class="section comments-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="comments.title">Comments</h2>
+            <p class="section-subtitle" data-i18n="comments.subtitle">Leave a message for me!</p>
+            
+            <div class="comment-input-area">
+                <input type="text" id="comment-name" class="input-field" data-placeholder="comments.namePlaceholder" placeholder="Your Name">
+                <textarea id="comment-text" class="input-field textarea-field" data-placeholder="comments.textPlaceholder" placeholder="Write your message..."></textarea>
+                <button id="save-comment-btn" class="btn btn-primary" data-i18n="comments.save">Post Comment</button>
+            </div>
+
+            <div id="comments-list" class="comments-list">
+                <!-- Comments will be rendered here -->
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2 class="footer-title" data-i18n="contact.title">Let's Connect</h2>
+            <p data-i18n="contact.subtitle">Open for collaborations and interesting conversations.</p>
+            <div class="social-links">
+                <a href="https://t.me/artigaliyev_bekhruz" target="_blank" class="social-link">Telegram</a>
+                <a href="https://www.instagram.com/_.artigaliyev._/" target="_blank" class="social-link">Instagram</a>
+            </div>
+            <p class="copyright">&copy; <span id="year"></span> Artigaliyev Bekhruz. <span data-i18n="contact.rights">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
